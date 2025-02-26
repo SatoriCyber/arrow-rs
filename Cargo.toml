@@ -57,7 +57,7 @@ exclude = [
     # scratch this way, this is a stand-alone package that compiles independently of the others.
     "arrow-pyarrow-integration-testing",
     # object_store is excluded because it follows a separate release cycle from the other arrow crates
-    "object_store"
+    "object_store",
 ]
 
 [workspace.package]
@@ -67,11 +67,7 @@ repository = "https://github.com/apache/arrow-rs"
 authors = ["Apache Arrow <dev@arrow.apache.org>"]
 license = "Apache-2.0"
 keywords = ["arrow"]
-include = [
-    "benches/*.rs",
-    "src/**/*.rs",
-    "Cargo.toml",
-]
+include = ["benches/*.rs", "src/**/*.rs", "Cargo.toml"]
 edition = "2021"
 rust-version = "1.62"
 
@@ -92,4 +88,4 @@ arrow-select = { version = "47.0.0", path = "./arrow-select" }
 arrow-string = { version = "47.0.0", path = "./arrow-string" }
 parquet = { version = "47.0.0", path = "./parquet", default-features = false }
 
-chrono = { version = "0.4.31", default-features = false, features = ["clock"] }
+chrono = { version = "0.4.40", default-features = false, features = ["clock"] }
